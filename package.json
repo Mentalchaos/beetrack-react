@@ -2,7 +2,7 @@
   "name": "beeetrack-javascript-test",
   "version": "1.0.0",
   "devDependencies": {
-    "json-server": "^0.11.2",
+    "json-server": "^1.0.0-beta.3",
     "prop-types": "^15.7.2"
   },
   "dependencies": {
@@ -11,7 +11,7 @@
     "react": "^16.12.0",
     "react-dom": "^16.12.0",
     "react-dynamic-modal": "^1.1.1",
-    "react-scripts": "3.2.0",
+    "react-scripts": "5.0.1",
     "reactstrap": "^8.2.0"
   },
   "scripts": {
